@@ -1,0 +1,6 @@
+Brio GitHub Review Marker Test
+
+This file is used to verify whether GitHub preserves a unique
+operation marker in a pull request review.
+
+No production code is involved.
